@@ -841,8 +841,17 @@ h2 { font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 400; margin-bottom: 2rem;
 
 /* Responsive */
 @media (max-width: 992px) {
-    .about-grid, .partners-flex {
+    .about-grid {
         grid-template-columns: 1fr;
+    }
+    
+    .partners-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .partner-benefits li {
+        justify-content: center;
     }
     
     .footer-content {
